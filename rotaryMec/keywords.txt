@@ -1,0 +1,19 @@
+#######################################
+# Class
+#######################################
+rotaryMec    KEYWORD1
+
+#######################################
+# Methods
+#######################################
+begin        KEYWORD2
+update       KEYWORD2
+getDelta     KEYWORD2
+wasClicked   KEYWORD2
+isPressed    KEYWORD2
+
+#######################################
+# Internal (non colorati ma utili)
+#######################################
+handleEncoder    KEYWORD2
+handleButton     KEYWORD2
